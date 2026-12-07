@@ -649,3 +649,36 @@ body.about-side-open #dock-home .portfolio-dock { left: calc((100% - var(--about
 .about-drawer .about-window .about-qualifications > section { background: #fff; padding: 1.25rem; }
 .about-drawer .about-window .about-qualifications ul { columns: 2; column-gap: 1.5rem; }
 .about-drawer .about-window .about-qualifications li { break-inside: avoid; }
+
+
+/* Phone homepage: arrange the collage vertically to fill the available screen. */
+@media (max-width: 600px) {
+  .home.home-collage {
+    width: 94vw;
+    height: clamp(25rem, calc(100svh - 8rem), 47rem);
+    margin-left: calc(50% - 47vw);
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+  }
+  .home-collage .collage-books { left: 0; top: 0; width: 43%; height: 20%; }
+  .home-collage .collage-cabbage { left: 46%; top: 1%; width: 20%; height: 12%; }
+  .home-collage .collage-coffee { left: 43%; top: 13%; width: 28%; height: 17%; }
+  .home-collage .collage-road { left: 68%; top: 0; width: 32%; height: 25%; }
+  .home-collage .collage-sea { left: 0; top: 22%; width: 40%; height: 20%; }
+  .home-collage .collage-selfie { left: 35%; top: 31%; width: 34%; height: 39%; }
+  .home-collage .collage-childhood { left: 0; top: 45%; width: 35%; height: 21%; }
+  .home-collage .collage-logo { left: 33%; top: 25%; width: 42%; height: 16%; padding: 1%; }
+  .home-collage .collage-polaroid { left: 68%; top: 45%; width: 12%; height: 14%; }
+  .home-collage .collage-cart { left: 76%; top: 25%; width: 24%; height: 42%; }
+  .home-collage .collage-tree { left: 68%; top: 69%; width: 32%; height: 26%; }
+  .home-collage .collage-video { left: 42%; top: 71%; width: 25%; height: 28%; }
+  .home-collage .collage-bowl { left: 0; top: 68%; width: 43%; height: 31%; }
+}
+@media (max-width: 600px) {
+  .home-collage .collage-selfie { top: 41%; height: 29%; }
+  .home-collage .collage-childhood { height: 29%; }
+  .home-collage .collage-bowl { left: -3%; top: auto; bottom: 1%; width: 53%; height: auto; aspect-ratio: 2 / 1; }
+}
+@media (max-width: 600px) {
+  .home-collage .collage-cart { left: 62%; width: 38%; height: auto; object-fit: contain; }
+}
